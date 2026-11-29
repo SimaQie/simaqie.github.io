@@ -7,15 +7,19 @@
 <div class="pub-row">
 
   <div class="col-sm-3 abbr">
-    <img src="assets/img/ProMix.svg" class="teaser img-fluid z-depth-1" alt="ProMix learns data mixture weights with a proxy and reference model before training a VLA model" loading="lazy">
-    <abbr class="badge">Research</abbr>
+    <img src="assets/img/ProMix.png" class="teaser img-fluid z-depth-1" alt="ProMix two-stage framework: proxy-reference mixture optimization transfers mixture weights to final VLA model training" loading="lazy">
+    <abbr class="badge">ICRA</abbr>
   </div>
 
   <div class="col-sm-9">
-    <div class="title">ProMix: Efficient Data Mixture Optimization for Robotic Imitation via Proxy-Reference DRO</div>
-    <div class="author"><b>Qie Sima</b>, et al.</div>
-    <div class="periodical"><em>Ongoing research, 2026</em></div>
-    <div class="links">Learns domain mixture weights with a lightweight proxy and frozen reference model, then transfers the weights to VLA training.</div>
+    <div class="title"><a href="https://arxiv.org/abs/2611.29873">ProMix: Efficient Data Mixture Optimization for Robotic Imitation via Proxy-Reference DRO</a></div>
+    <div class="author"><b>Qie Sima</b>, Wei Xue, Yike Guo</div>
+    <div class="periodical"><em>2026 IEEE International Conference on Robotics and Automation (ICRA), June 2026. Vienna, Austria</em></div>
+    <div class="links">
+      <a href="https://arxiv.org/pdf/2611.29873" class="btn btn-sm z-depth-0" target="_blank">PDF</a>
+      <a href="assets/files/publications.bib" class="btn btn-sm z-depth-0" target="_blank">BibTeX</a>
+      <strong><i>ICRA 2026</i></strong>
+    </div>
   </div>
 </div>
 </li>
