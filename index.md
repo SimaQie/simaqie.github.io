@@ -4,11 +4,11 @@ layout: homepage
 
 ## About Me
 
-Welcome! I am currently a Ph.D. student in Computer Science at the Academy of Interdisciplinary Studies (AIS), Hong Kong University of Science and Technology (HKUST). Prior to my doctoral study, I received my M.Sc. degree from the Department of Computer Science and Technology, Tsinghua University, supervised by [Prof. Huaping Liu](https://sites.google.com/site/thuliuhuaping/home), and my B.Eng. degree from [Tsien's Excellence Education Program](https://www.hy.tsinghua.edu.cn/hyen/Academics/Lectures.htm), Tsinghua University.
+Welcome! I am currently a Ph.D. student in Computer Science at the Academy of Interdisciplinary Studies (AIS), Hong Kong University of Science and Technology (HKUST), and an Embodied AI Algorithm Engineer working on **VLA pre-training** at AgiBot. Prior to my doctoral study, I received my M.Sc. degree from the Department of Computer Science and Technology, Tsinghua University, supervised by [Prof. Huaping Liu](https://sites.google.com/site/thuliuhuaping/home), and my B.Eng. degree from [Tsien's Excellence Education Program](https://www.hy.tsinghua.edu.cn/hyen/Academics/Lectures.htm), Tsinghua University.
 
-My research interest mainly focuses on **Multi-modal Large Models Pretraining**, **VLA Pre-training** and **Data Auto-labeling & Mixture Optimization** for embodied intelligence. My previous work involves the navigation and mobile manipulation in embodied scenarios (AI2-THOR, Habitat et al.). My ultimate goal is to discover generalizable representations for a wide range of robot skills.
+My research interest mainly focuses on **Multi-modal Large Models Pretraining**, **VLA Pre-training** and **Data Auto-labeling & Mixture Optimization** for embodied intelligence. My current work centers on **data mixture and data engines** for embodied foundation models — building automated pipelines that curate, annotate and mix large-scale robot trajectories for VLA pre-training. My previous work involves the navigation and mobile manipulation in embodied scenarios (AI2-THOR, Habitat et al.). My ultimate goal is to discover generalizable representations for a wide range of robot skills.
 
-<p class="availability">I am currently seeking industry or postdoctoral positions in model pretraining and data optimization for embodied intelligence. If you have positions in related areas, please feel free to contact me.</p>
+<p class="availability">I am currently seeking industry or postdoctoral positions in model pretraining and data optimization for embodied intelligence. If you have positions in related areas, please feel free to contact me. Beyond positions, I am always happy to chat about VLA training recipes, data curation, and what actually transfers to real robots.</p>
 
 ## News
 
