@@ -12,6 +12,7 @@ My research interest mainly focuses on **Multi-modal Large Models Pretraining**,
 
 ## News
 
+- **\[11/2026\]** Attended CoRL 2026 and enjoyed many great conversations with friends on real-robot deployment post-training and tactile sensing!
 - **\[05/2026\]** Co-organizing the AgiBot World Challenge 2026 at ICRA 2026!
 - **\[05/2026\]** Attended the ICRA 2026 with 1 presented poster in Vienna!
 - **\[01/2026\]** Granted a US Patent on robot control (US 12,521,890).
