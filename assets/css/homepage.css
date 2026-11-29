@@ -56,7 +56,6 @@ strong, b { color: var(--ink); font-weight: 600; }
 .profile-subposition { font-size: 13px; margin-bottom: 0; }
 .profile-affiliation { font-size: 13px; line-height: 1.65; margin-top: 10px; }
 .profile-affiliation a { display: block; color: var(--body); }
-.profile-email { display: inline-block; margin-top: 15px; font-size: 13px; }
 .profile-links { display: flex; align-items: center; flex-wrap: wrap; gap: 14px; margin-top: 18px; }
 .profile-links a { color: var(--muted); }
 .profile-links a:hover { color: var(--accent); text-decoration: none; }
@@ -177,7 +176,6 @@ strong, b { color: var(--ink); font-weight: 600; }
   .profile-position { font-size: 13px; margin-bottom: 4px; }
   .profile-subposition { font-size: 12px; }
   .profile-affiliation { font-size: 11px; }
-  .profile-email { font-size: 12px; margin-top: 10px; }
   .profile-links { gap: 12px; margin-top: 14px; }
   .profile-links svg { width: 17px; height: 17px; }
   .home-content h2 { font-size: 25px; margin-top: 38px; gap: 15px; }
